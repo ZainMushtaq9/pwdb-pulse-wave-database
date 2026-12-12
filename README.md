@@ -23,3 +23,9 @@ Each CSV holds one wave type at one site for all subjects (one row per subject, 
 ## Citation
 
 Charlton PH et al. (2019). *A database of virtual healthy subjects for pulse wave analysis.* American Journal of Physiology – Heart and Circulatory Physiology. Please cite the original authors when you use this data.
+
+---
+
+**Author:** Muhammad Zain Mushtaq — AI/ML Engineer & Data Scientist, Multan, Pakistan
+
+**Portfolio:** [zainmushtaq9.github.io](https://zainmushtaq9.github.io/) · **LinkedIn:** [Muhammad Zain Mushtaq](https://www.linkedin.com/in/muhammad-zain-mushtaq-ab54871b2)
